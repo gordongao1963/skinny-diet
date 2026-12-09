@@ -61,7 +61,8 @@
       .nav-note { display:none; }
     }
   .languages { display:flex; gap:10px; align-items:center; font-size:.9rem; white-space:nowrap; } .languages a { text-decoration:none; } .languages a:hover { text-decoration:underline; }
-  </style>
+  .hero-photo { display:block;width:100%;height:440px;object-fit:cover;border-radius:30px; } .lifestyle-photo { display:block;width:100%;height:320px;object-fit:cover;border-radius:26px; } .photo-credit { font-size:.72rem;color:var(--muted);margin:8px 0 0; } @media(max-width:760px){.hero-photo{height:330px}.lifestyle-photo{height:260px}}
+</style>
 </head>
 <body>
   <header>
@@ -79,7 +80,11 @@
         <p class="lead">Skinny.diet is being developed as a thoughtful dietary monitoring and management aid — helping you understand everyday eating patterns and make more informed, sustainable choices.</p>
         <div class="pill"><span class="dot"></span> Coming soon</div>
       </div>
-      <div class="visual" aria-label="Illustrative nutrition tracking dashboard">
+      <div><img class="hero-photo" src="https://images.pexels.com/photos/4853103/pexels-photo-4853103.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="A man and woman jogging outdoors" fetchpriority="high"><p class="photo-credit"><a href="https://www.pexels.com/photo/a-couple-jogging-4853103/">Ketut Subiyanto / Pexels</a></p></div>
+    </section>
+
+    <section class="section"><div class="wrap principle"><div><img class="lifestyle-photo" src="https://images.pexels.com/photos/4426462/pexels-photo-4426462.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="A woman jogging in a park" loading="lazy"><p class="photo-credit"><a href="https://www.pexels.com/photo/fit-sportswoman-jogging-in-countryside-during-sunny-day-4426462/">Ketut Subiyanto / Pexels</a></p></div><div><div class="eyebrow">Modern active lifestyle</div><h2>Eat well. Live well. Be your best.</h2><p class="intro">Find balance between work and personal health, with everyday nutrition and movement that fit your life.</p></div></div></section>
+    <section class="section"><div class="wrap">      <div class="visual" aria-label="Illustrative nutrition tracking dashboard">
         <div class="sun"></div>
         <div class="panel">
           <div class="panel-top"><span>YOUR DAILY OVERVIEW</span><span>PREVIEW</span></div>
@@ -91,8 +96,7 @@
           <p class="note">Illustrative concept only — not a live tracker or health assessment.</p>
         </div>
       </div>
-    </section>
-
+</div></section>
     <section class="section">
       <div class="wrap">
         <div class="eyebrow">The idea</div>
