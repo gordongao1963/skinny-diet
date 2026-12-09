@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Skinny.diet is being developed as a practical dietary monitoring and management aid to support healthier everyday choices.">
+  <meta name="theme-color" content="#f5f6ef">
+  <title>Skinny.diet — A clearer picture of your everyday health</title>
+  <style>
+    :root {
+      --ink: #20352d; --muted: #65756d; --green: #547b64;
+      --pale: #e8eee4; --cream: #f5f6ef; --white: #fffefa;
+      --line: #dce4d9; --accent: #d8e5d2;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--cream); color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+    header { padding: 26px 0; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:24px; }
+    .brand { font-size: 1.45rem; font-weight: 750; letter-spacing: -.06em; text-decoration:none; }
+    .brand span { color: var(--green); }
+    .nav-note { color:var(--muted); font-size:.9rem; }
+    .hero { padding: 78px 0 84px; display:grid; grid-template-columns: 1.08fr .92fr; gap:64px; align-items:center; }
+    .eyebrow { color:var(--green); text-transform:uppercase; letter-spacing:.16em; font-size:.75rem; font-weight:750; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5.4rem); line-height:1.02; letter-spacing:-.065em; margin:18px 0 24px; max-width:700px; }
+    .lead { font-size:1.18rem; color:var(--muted); max-width:580px; }
+    .pill { display:inline-flex; align-items:center; gap:9px; border:1px solid var(--line); background:var(--white); border-radius:999px; padding:10px 15px; color:var(--green); font-size:.88rem; font-weight:650; margin-top:24px; }
+    .dot { width:8px; height:8px; border-radius:50%; background:#82a68a; }
+    .visual { background:var(--pale); border-radius:34px; min-height:390px; padding:30px; position:relative; overflow:hidden; }
+    .sun { position:absolute; width:230px; height:230px; border-radius:50%; background:#d5e3cf; right:-55px; top:-55px; }
+    .panel { position:relative; background:var(--white); border:1px solid rgba(32,53,45,.07); border-radius:22px; padding:24px; box-shadow:0 18px 50px rgba(32,53,45,.08); }
+    .panel-top { display:flex; justify-content:space-between; color:var(--muted); font-size:.82rem; }
+    .panel h3 { margin:8px 0 18px; font-size:1.25rem; letter-spacing:-.03em; }
+    .metric { display:flex; align-items:center; justify-content:space-between; padding:13px 0; border-top:1px solid var(--line); }
+    .metric strong { font-size:1.05rem; }
+    .tag { background:#edf3e9; color:var(--green); border-radius:999px; padding:5px 10px; font-size:.75rem; font-weight:700; }
+    .note { margin:16px 0 0; color:var(--muted); font-size:.78rem; }
+    .section { padding:70px 0; border-top:1px solid var(--line); }
+    .section h2 { font-size:clamp(2rem,4vw,3.1rem); letter-spacing:-.055em; line-height:1.1; margin:12px 0 16px; }
+    .intro { max-width:650px; color:var(--muted); font-size:1.05rem; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:22px; padding:26px; }
+    .icon { width:42px; height:42px; display:grid; place-items:center; border-radius:14px; background:var(--pale); color:var(--green); font-size:1.25rem; }
+    .card h3 { margin:18px 0 8px; font-size:1.12rem; }
+    .card p { margin:0; color:var(--muted); font-size:.94rem; }
+    .principle { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+    .principle-box { background:#e9eee5; border-radius:26px; padding:30px; font-size:1.25rem; line-height:1.45; letter-spacing:-.02em; }
+    footer { padding:28px 0 42px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); }
+    .footer-row { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .hero { grid-template-columns:1fr; gap:38px; padding:48px 0 60px; }
+      .visual { min-height:340px; padding:18px; }
+      .cards, .principle { grid-template-columns:1fr; }
+      .section { padding:54px 0; }
+      .nav-note { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Skinny dot diet home">skinny<span>.</span>diet</a>
+      <div class="nav-note">Everyday nutrition. Better-informed choices.</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">A healthier relationship with food</div>
+        <h1>A clearer picture of your everyday health.</h1>
+        <p class="lead">Skinny.diet is being developed as a thoughtful dietary monitoring and management aid — helping you understand everyday eating patterns and make more informed, sustainable choices.</p>
+        <div class="pill"><span class="dot"></span> Coming soon</div>
+      </div>
+      <div class="visual" aria-label="Illustrative nutrition tracking dashboard">
+        <div class="sun"></div>
+        <div class="panel">
+          <div class="panel-top"><span>YOUR DAILY OVERVIEW</span><span>PREVIEW</span></div>
+          <h3>Small habits, seen clearly.</h3>
+          <div class="metric"><span>Food &amp; nutrition</span><span class="tag">Track patterns</span></div>
+          <div class="metric"><span>Water &amp; hydration</span><span class="tag">Build awareness</span></div>
+          <div class="metric"><span>Daily habits</span><span class="tag">Stay consistent</span></div>
+          <div class="metric"><span>Personal insights</span><span class="tag">Learn over time</span></div>
+          <p class="note">Illustrative concept only — not a live tracker or health assessment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="eyebrow">The idea</div>
+        <h2>Make your nutrition easier to understand.</h2>
+        <p class="intro">Healthy change is easier to sustain when you can see your habits clearly. Skinny.diet aims to bring useful dietary information and practical daily tracking together in one approachable place.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">◷</div>
+            <h3>Monitor everyday choices</h3>
+            <p>Keep a simple record of meals, routines and other dietary habits that matter to you.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">◎</div>
+            <h3>Understand your patterns</h3>
+            <p>Turn day-to-day observations into a more useful picture of your nutrition over time.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">✳</div>
+            <h3>Support healthier routines</h3>
+            <p>Use practical prompts and information to help make balanced choices more manageable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap principle">
+        <div>
+          <div class="eyebrow">Our approach</div>
+          <h2>Progress, not perfection.</h2>
+          <p class="intro">No extreme promises or one-size-fits-all rules. The goal is to support better awareness, thoughtful decisions and habits that can fit real life.</p>
+        </div>
+        <div class="principle-box">“Understand what you do today. Make a better-informed choice tomorrow.”</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span><strong>skinny.diet</strong> · A work in progress</span>
+      <span>Information and wellness support only. Not medical advice, diagnosis or treatment.</span>
+    </div>
+  </footer>
+</body>
+</html>
